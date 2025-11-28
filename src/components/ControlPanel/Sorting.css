@@ -1,0 +1,22 @@
+
+.sorting-button {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.sorting-button:hover {
+    background: #e9ecef;
+    border-color: #3b82f6;
+}
+
+.sorting-button.active {
+    background: #3b82f6;
+    color: white;
+    border-color: #3b82f6;
+}

@@ -1,0 +1,29 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Изучить Redux",
+      "completed": true
+    },
+    {
+      "id": "2",
+      "title": "Создать Todo List",
+      "completed": true
+    },
+    {
+      "id": "4",
+      "title": "Протестировать приложение",
+      "completed": false
+    },
+    {
+      "id": "ca00",
+      "title": "Новая задача",
+      "completed": false
+    },
+    {
+      "id": "b7a5",
+      "title": "Новая задача",
+      "completed": false
+    }
+  ]
+}
